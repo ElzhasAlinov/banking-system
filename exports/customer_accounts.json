@@ -1,0 +1,84 @@
+[
+  {
+    "accounts": [
+      {
+        "account": "KZ11BANK0000000001",
+        "balance": 450000.0,
+        "currency": "KZT"
+      },
+      {
+        "account": "KZ11BANK0000000002",
+        "balance": 1250000.0,
+        "currency": "KZT"
+      }
+    ],
+    "lastname": "Toleu",
+    "firstname": "Yelaman",
+    "customerid": 1
+  },
+  {
+    "accounts": [
+      {
+        "account": "KZ11BANK0000000003",
+        "balance": 310500.0,
+        "currency": "KZT"
+      }
+    ],
+    "lastname": "Alinov",
+    "firstname": "Elzhas",
+    "customerid": 2
+  },
+  {
+    "accounts": [
+      {
+        "account": "KZ11BANK0000000004",
+        "balance": 98000.0,
+        "currency": "KZT"
+      }
+    ],
+    "lastname": "Baiseitova",
+    "firstname": "Aliya",
+    "customerid": 3
+  },
+  {
+    "accounts": [
+      {
+        "account": "KZ11BANK0000000005",
+        "balance": 3000000.0,
+        "currency": "KZT"
+      }
+    ],
+    "lastname": "Sadykov",
+    "firstname": "Nurlan",
+    "customerid": 4
+  },
+  {
+    "accounts": [
+      {
+        "account": "KZ11BANK0000000006",
+        "balance": 15200.0,
+        "currency": "KZT"
+      }
+    ],
+    "lastname": "Amanova",
+    "firstname": "Gulnara",
+    "customerid": 5
+  },
+  {
+    "accounts": [
+      {
+        "account": "KZ11BANK0000000007",
+        "balance": 780000.0,
+        "currency": "KZT"
+      },
+      {
+        "account": "KZ11BANK0000000008",
+        "balance": 0.0,
+        "currency": "KZT"
+      }
+    ],
+    "lastname": "Yesenov",
+    "firstname": "Timur",
+    "customerid": 6
+  }
+]

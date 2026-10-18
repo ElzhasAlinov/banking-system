@@ -1,0 +1,30 @@
+[
+  {
+    "amount": 25000000.0,
+    "loanid": 1,
+    "status": "active",
+    "loan_type": "Mortgage",
+    "branchname": "Almaty Central"
+  },
+  {
+    "amount": 6500000.0,
+    "loanid": 2,
+    "status": "active",
+    "loan_type": "Car Loan",
+    "branchname": "Astana Main"
+  },
+  {
+    "amount": 900000.0,
+    "loanid": 3,
+    "status": "overdue",
+    "loan_type": "Consumer Loan",
+    "branchname": "Shymkent Branch"
+  },
+  {
+    "amount": 12000000.0,
+    "loanid": 4,
+    "status": "active",
+    "loan_type": "Business Loan",
+    "branchname": "Karaganda Branch"
+  }
+]
