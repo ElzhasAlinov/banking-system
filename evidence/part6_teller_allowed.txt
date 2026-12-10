@@ -1,0 +1,15 @@
+BEGIN
+SET
+session_user|current_user
+postgres|teller_group
+(1 row)
+accountnumber|balance
+KZ11BANK0000000001|450000.00
+KZ11BANK0000000002|1250000.00
+(2 rows)
+INSERT 0 1
+accountnumber|balance
+KZ11BANK0000000001|450001.00
+(1 row)
+UPDATE 1
+ROLLBACK

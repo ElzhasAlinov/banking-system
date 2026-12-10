@@ -1,0 +1,29 @@
+database_name
+bank_project_copy
+(1 row)
+table_name
+account
+accounttype
+atm
+branch
+card
+cardtype
+customer
+customerloan
+employee
+jobposition
+loan
+loanpayment
+loantype
+transaction
+transactiontype
+(15 rows)
+accounttypeid|typename|interestrate|minbalance
+1|Current|0.00|0.00
+2|Savings|9.50|50000.00
+3|Term Deposit|14.00|200000.00
+4|Salary|1.00|0.00
+(4 rows)
+account_types
+4
+(1 row)

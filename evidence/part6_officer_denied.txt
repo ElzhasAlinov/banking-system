@@ -1,0 +1,5 @@
+SET
+accountnumber|balance
+KZ11BANK0000000001|450000.00
+(1 row)
+ERROR:  permission denied for table account

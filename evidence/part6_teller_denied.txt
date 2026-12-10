@@ -1,0 +1,5 @@
+SET
+loanid|amount
+1|25000000.00
+(1 row)
+ERROR:  permission denied for table loan

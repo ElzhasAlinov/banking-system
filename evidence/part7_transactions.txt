@@ -1,0 +1,46 @@
+step|accountnumber|balance
+initial|KZ11BANK0000000001|450000.00
+initial|KZ11BANK0000000002|1250000.00
+initial|KZ11BANK0000000003|310500.00
+(3 rows)
+BEGIN
+UPDATE 1
+UPDATE 1
+UPDATE 1
+step|accountnumber|balance
+before rollback|KZ11BANK0000000001|420000.00
+before rollback|KZ11BANK0000000002|1260000.00
+before rollback|KZ11BANK0000000003|330500.00
+(3 rows)
+ROLLBACK
+step|accountnumber|balance
+after rollback|KZ11BANK0000000001|450000.00
+after rollback|KZ11BANK0000000002|1250000.00
+after rollback|KZ11BANK0000000003|310500.00
+(3 rows)
+BEGIN
+UPDATE 1
+UPDATE 1
+SAVEPOINT
+UPDATE 1
+UPDATE 1
+step|accountnumber|balance
+before rollback to savepoint|KZ11BANK0000000001|420000.00
+before rollback to savepoint|KZ11BANK0000000002|1260000.00
+before rollback to savepoint|KZ11BANK0000000003|330500.00
+(3 rows)
+ROLLBACK
+step|accountnumber|balance
+after rollback to savepoint|KZ11BANK0000000001|440000.00
+after rollback to savepoint|KZ11BANK0000000002|1260000.00
+after rollback to savepoint|KZ11BANK0000000003|310500.00
+(3 rows)
+COMMIT
+step|accountnumber|balance
+after commit|KZ11BANK0000000001|440000.00
+after commit|KZ11BANK0000000002|1260000.00
+after commit|KZ11BANK0000000003|310500.00
+(3 rows)
+selected_accounts_total
+2010500.00
+(1 row)

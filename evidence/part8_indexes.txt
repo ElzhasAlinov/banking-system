@@ -1,0 +1,35 @@
+SELECT 60000
+ANALYZE
+QUERY PLAN
+Sort  (cost=1568.88..1569.33 rows=183 width=17) (actual time=2.908..2.913 rows=180 loops=1)
+  Sort Key: txn_timestamp DESC
+  Sort Method: quicksort  Memory: 32kB
+  Buffers: local hit=512
+  ->  Seq Scan on transaction_benchmark  (cost=0.00..1562.00 rows=183 width=17) (actual time=0.225..2.891 rows=180 loops=1)
+        Filter: ((txn_timestamp >= '2025-01-23 00:00:00'::timestamp without time zone) AND (txn_timestamp < '2025-01-24 00:00:00'::timestamp without time zone) AND ((accountnumber)::text = 'KZ11BANK0000000001'::text))
+        Rows Removed by Filter: 59820
+        Buffers: local hit=512
+Planning:
+  Buffers: shared hit=28
+Planning Time: 0.169 ms
+Execution Time: 2.926 ms
+(12 rows)
+CREATE INDEX
+ANALYZE
+QUERY PLAN
+Index Scan using transaction_benchmark_account_time_idx on transaction_benchmark  (cost=0.41..290.14 rows=185 width=17) (actual time=0.031..0.053 rows=180 loops=1)
+  Index Cond: (((accountnumber)::text = 'KZ11BANK0000000001'::text) AND (txn_timestamp >= '2025-01-23 00:00:00'::timestamp without time zone) AND (txn_timestamp < '2025-01-24 00:00:00'::timestamp without time zone))
+  Buffers: local hit=3 read=4
+Planning:
+  Buffers: shared hit=14, local read=1
+Planning Time: 0.111 ms
+Execution Time: 0.066 ms
+(7 rows)
+matching_rows
+180
+(1 row)
+CREATE INDEX
+indexname|indexdef
+transaction_account_time_idx|CREATE INDEX transaction_account_time_idx ON public.transaction USING btree (accountnumber, txntimestamp DESC)
+transaction_pkey|CREATE UNIQUE INDEX transaction_pkey ON public.transaction USING btree (transactionid)
+(2 rows)

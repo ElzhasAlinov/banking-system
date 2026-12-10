@@ -1,0 +1,6 @@
+CREATE ROLE
+CREATE ROLE
+rolname|rolcanlogin|rolinherit|rolsuper|rolcreatedb|rolcreaterole
+loan_officer_group|f|f|f|f|f
+teller_group|f|t|f|f|f
+(2 rows)

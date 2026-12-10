@@ -1,0 +1,53 @@
+rolname|rolcanlogin|rolinherit|rolsuper|rolcreatedb|rolcreaterole
+teller_group|f|t|f|f|f
+(1 row)
+group_role|member|granted_by|inherit_option|set_option
+teller_group|teller_alinov|postgres|t|t
+teller_group|teller_toleu|postgres|t|t
+(2 rows)
+table_name|grantor|privileges
+account|postgres|INSERT, SELECT, UPDATE
+accounttype|postgres|SELECT
+atm|postgres|SELECT
+branch|postgres|SELECT
+card|postgres|INSERT, SELECT, UPDATE
+cardtype|postgres|SELECT
+customer|postgres|INSERT, SELECT, UPDATE
+customerloan|postgres|SELECT
+employee|postgres|SELECT
+jobposition|postgres|SELECT
+loan|postgres|SELECT
+loanpayment|postgres|SELECT
+loantype|postgres|SELECT
+transaction|postgres|INSERT, SELECT, UPDATE
+transactiontype|postgres|SELECT
+(15 rows)
+oid|relname|relkind|relpersistence|relhasindex|owner
+16513|transaction|r|p|t|postgres
+(1 row)
+attnum|attname|data_type|attnotnull
+1|transactionid|integer|t
+2|accountnumber|character varying(20)|t
+3|transactiontypeid|integer|t
+4|atmid|integer|f
+5|employeeid|integer|f
+6|amount|numeric(14,2)|t
+7|txntimestamp|timestamp without time zone|t
+8|description|character varying(150)|f
+(8 rows)
+conname|contype|definition
+chk_txn_channel|c|CHECK (((atmid IS NULL) OR (employeeid IS NULL)))
+transaction_accountnumber_fkey|f|FOREIGN KEY (accountnumber) REFERENCES account(accountnumber)
+transaction_amount_check|c|CHECK ((amount > (0)::numeric))
+transaction_atmid_fkey|f|FOREIGN KEY (atmid) REFERENCES atm(atmid)
+transaction_employeeid_fkey|f|FOREIGN KEY (employeeid) REFERENCES employee(employeeid)
+transaction_pkey|p|PRIMARY KEY (transactionid)
+transaction_transactiontypeid_fkey|f|FOREIGN KEY (transactiontypeid) REFERENCES transactiontype(transactiontypeid)
+(7 rows)
+indexname|index_oid|indexdef
+transaction_account_time_idx|16615|CREATE INDEX transaction_account_time_idx ON public.transaction USING btree (accountnumber, txntimestamp DESC)
+transaction_pkey|16519|CREATE UNIQUE INDEX transaction_pkey ON public.transaction USING btree (transactionid)
+(2 rows)
+can_select|can_insert|can_update|can_delete
+t|t|t|f
+(1 row)

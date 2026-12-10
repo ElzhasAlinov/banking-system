@@ -1,0 +1,12 @@
+CREATE ROLE
+CREATE ROLE
+CREATE ROLE
+CREATE ROLE
+GRANT ROLE
+GRANT ROLE
+group_role|member|inherit_option|set_option
+loan_officer_group|officer_alinov|f|t
+loan_officer_group|officer_toleu|f|t
+teller_group|teller_alinov|t|t
+teller_group|teller_toleu|t|t
+(4 rows)

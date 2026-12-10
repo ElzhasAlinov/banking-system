@@ -1,0 +1,1 @@
+Source, template copy and restored backup matched across 15 tables, 82 rows, 25 index definitions and 63 constraints. For CHECK expressions that use arrays, equivalent text casts were normalized. Both copies rejected an invalid account status (SQLSTATE 23514, chk_account_status).

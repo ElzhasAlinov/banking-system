@@ -1,0 +1,10 @@
+datname
+bank_project
+(1 row)
+pid|usename|application_name|state
+(0 rows)
+CREATE DATABASE
+datname
+bank_project
+bank_project_copy
+(2 rows)

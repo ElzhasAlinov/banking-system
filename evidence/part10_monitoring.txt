@@ -1,0 +1,50 @@
+pid|usename|application_name|state|wait_event_type
+24372|postgres|bank_activity_observer|idle|Client
+23464|postgres|bank_demo_worker|active|Timeout
+22144|postgres|psql|active|
+(3 rows)
+pid|usename|application_name|wait_event
+22144|postgres|psql|
+23464|postgres|bank_demo_worker|PgSleep
+(2 rows)
+datname|numbackends|tup_returned|tup_fetched
+bank_project|3|25983|22625
+(1 row)
+xact_commit|xact_rollback
+155|5
+(1 row)
+relname|seq_scan|idx_scan|n_live_tup|n_tup_upd
+account|14|37|8|8
+(1 row)
+relname|n_tup_upd
+account|8
+loan|1
+accounttype|0
+atm|0
+branch|0
+card|0
+cardtype|0
+customer|0
+customerloan|0
+employee|0
+jobposition|0
+loanpayment|0
+loantype|0
+transaction|0
+transactiontype|0
+(15 rows)
+relname|indexrelname|idx_scan|idx_tup_read|idx_tup_fetch
+account|account_pkey|37|52|31
+(1 row)
+relname|indexrelname|idx_scan
+account|account_pkey|37
+branch|branch_pkey|24
+customer|customer_pkey|20
+loan|loan_pkey|16
+transactiontype|transactiontype_pkey|10
+accounttype|accounttype_pkey|9
+jobposition|jobposition_pkey|6
+cardtype|cardtype_pkey|5
+loantype|loantype_pkey|4
+atm|atm_pkey|3
+(10 rows)

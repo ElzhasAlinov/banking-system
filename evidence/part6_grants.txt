@@ -1,0 +1,38 @@
+REVOKE
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+grantee|table_name|privileges
+loan_officer_group|account|SELECT
+loan_officer_group|accounttype|SELECT
+loan_officer_group|atm|SELECT
+loan_officer_group|branch|SELECT
+loan_officer_group|card|SELECT
+loan_officer_group|cardtype|SELECT
+loan_officer_group|customer|SELECT
+loan_officer_group|customerloan|INSERT, SELECT, UPDATE
+loan_officer_group|employee|SELECT
+loan_officer_group|jobposition|SELECT
+loan_officer_group|loan|INSERT, SELECT, UPDATE
+loan_officer_group|loanpayment|INSERT, SELECT, UPDATE
+loan_officer_group|loantype|SELECT
+loan_officer_group|transaction|SELECT
+loan_officer_group|transactiontype|SELECT
+teller_group|account|INSERT, SELECT, UPDATE
+teller_group|accounttype|SELECT
+teller_group|atm|SELECT
+teller_group|branch|SELECT
+teller_group|card|INSERT, SELECT, UPDATE
+teller_group|cardtype|SELECT
+teller_group|customer|INSERT, SELECT, UPDATE
+teller_group|customerloan|SELECT
+teller_group|employee|SELECT
+teller_group|jobposition|SELECT
+teller_group|loan|SELECT
+teller_group|loanpayment|SELECT
+teller_group|loantype|SELECT
+teller_group|transaction|INSERT, SELECT, UPDATE
+teller_group|transactiontype|SELECT
+(30 rows)
